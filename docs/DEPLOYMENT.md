@@ -1,5 +1,12 @@
 # Hälsoutmaningen — Hosted deployment
 
+> **⚠️ MOTHBALLED since 2026-12-12 — the public app is intentionally offline.**
+> Nothing was deleted; the Worker has no public hostname and the schedulers are
+> paused. Everything below still describes how the system is wired, but a
+> release will not become publicly reachable until the route flags in
+> `wrangler.jsonc` are restored. See **[`MOTHBALL.md`](./MOTHBALL.md)** for the
+> shutdown details and the step-by-step restore procedure.
+
 How the production system is wired:
 
 ```

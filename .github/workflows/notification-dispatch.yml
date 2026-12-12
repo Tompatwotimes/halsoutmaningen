@@ -23,10 +23,20 @@ name: Notification dispatch
 # part in the URL" until this fix. The project ref is public, non-secret
 # information already hardcoded throughout this repo's own docs/migrations.
 
+# ===== MOTHBALLED 2026-12-12 — see docs/MOTHBALL.md =====
+# The product is intentionally offline. The 5-minute schedule below is
+# commented out so this job stops running on its own; the workflow, its
+# logic and its NOTIFICATION_DISPATCH_CRON_SECRET repo secret are all kept
+# intact. `workflow_dispatch` stays enabled so a maintainer can still fire
+# a single manual drain if ever needed.
+#
+# TO RESTORE: uncomment the `schedule:` block below, merge, and (if GitHub
+# shows the workflow as disabled after the inactivity period) re-enable it
+# once in the Actions tab. See docs/MOTHBALL.md §Restore.
 on:
   workflow_dispatch:
-  schedule:
-    - cron: '*/5 * * * *'
+  # schedule:
+  #   - cron: '*/5 * * * *'
 
 permissions:
   contents: read
