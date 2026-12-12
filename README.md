@@ -1,5 +1,10 @@
 # Hälsoutmaningen
 
+> **Status: mothballed since 2026-12-12.** The product is parked, not
+> decommissioned — the public app is offline, but the code, database, users,
+> history, uploaded files and deployment configuration are all preserved.
+> To bring it back, follow [`docs/MOTHBALL.md`](./docs/MOTHBALL.md).
+
 Private, mobile-first web app for running social training challenges. Reusable
 challenge platform — participant count, dates, rules and costs are all
 configuration, never hardcoded.
